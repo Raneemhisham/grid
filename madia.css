@@ -1,0 +1,145 @@
+
+@media (max-width: 768px) {
+  .parent {
+    grid-template-columns: 1fr; 
+    grid-template-areas:
+      "test-2"
+      "IPHONE"
+      "test-3"
+      "test-7"
+      "test-4"
+      "test-9"
+       "test-8"
+      "test-6"
+      
+     
+      
+      "test-10"
+      "test-11";
+  }
+
+
+  .test-1,
+  .item-2,
+  .item-3,
+  .item-4,
+  .item-5,
+  .item-6,
+  .item-7,
+  .item-8,
+  .item-9,
+  .item-10 {
+    width: 100%;
+    padding: 20px;
+    margin: 0 auto;
+  }
+
+ 
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  .test-1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .iphone-text{
+    width: 90%;
+    margin: auto;
+  }
+  .iphone-img{
+    width: 70%;
+    margin: auto;
+    margin-bottom: -30px;
+    margin-top: 10px;
+  }
+  .item-2-text{
+    width: 100%;
+  
+  }
+
+
+
+  
+.item-4{
+    display: flex;
+    flex-direction:column ;
+    justify-content: center;
+    align-items: center;
+}
+
+.Macintosh-text{
+    width: 100%;
+}
+
+.Macintosh-img {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+.tv{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+} 
+ .tv-img{
+    width: 100%;
+     
+ } 
+.tv-text{
+    width: 100%;
+    text-align: center;
+   
+   
+}
+} 
+
+
+@media (max-width: 1024px) {
+  .parent {
+    grid-template-columns: repeat(2, 1fr); 
+    grid-template-areas:
+     "test-2 test-2"
+      "IPHONE IPHONE"
+      "test-7 test-3"
+      "test-4 test-4"
+      "test-9 test-6"
+      "test-8 test-6"
+      "test-10 test-10"
+      "test-11 test-11";
+  }
+
+  
+  .test-1,
+  .item-2,
+  .item-3,
+  .item-4,
+  .item-5,
+  .item-6,
+  .item-7,
+  .item-8,
+  .item-9,
+  .item-10 {
+    width: 100%;
+    padding: 15px;
+    margin: 0 auto;
+  }
+
+  
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  .item-2{
+    padding-top: 50px;
+        padding-bottom: 50px;
+    
+  }
+  
+}
